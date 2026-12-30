@@ -12,7 +12,7 @@
 &nbsp;
 <img src="https://img.shields.io/badge/Tata%20Forage%20Intern-%230053A0?style=flat-square"/>
 &nbsp;
-<img src="https://img.shields.io/badge/9%20Projects-2ecc71?style=flat-square"/>
+<img src="https://img.shields.io/badge/10%20Projects-2ecc71?style=flat-square"/>
 
 <br/><br/>
 
@@ -156,6 +156,31 @@ Queried Zepto sales data using advanced SQL — CTEs, window functions & JOINs �
 
 </td>
 </tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+<img align="right" src="https://img.shields.io/badge/BRONZE%20%7C%20SILVER%20%7C%20GOLD-6366f1?style=flat-square"/>
+
+### `06` &nbsp; [SQL Data Warehouse Project — MySQL](https://github.com/Supritam-Pal/SQL_DATA_WAREHOUSE-PROJECT)
+
+Built an end-to-end SQL Data Warehouse using MySQL and Medallion Architecture. Loaded multiple CSV source datasets into the Bronze Layer, cleaned and transformed data in the Silver Layer, and integrated structured datasets in the Gold Layer to prepare analytics-ready data for business insights.
+
+**Key Highlights**
+- Designed a three-layer Bronze, Silver and Gold data architecture.
+- Performed data ingestion, cleaning, standardization and transformation using SQL.
+- Integrated customer, product and sales datasets from multiple CSV sources.
+- Prepared structured, business-ready datasets for analytical queries.
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-6366f1?style=flat-square)
+![Medallion Architecture](https://img.shields.io/badge/Medallion%20Architecture-6366f1?style=flat-square)
+
+🔗 **[View Project Repository](https://github.com/Supritam-Pal/SQL_DATA_WAREHOUSE-PROJECT)**
+
+</td>
+</tr>
 </table>
 
 ---
@@ -167,7 +192,7 @@ Queried Zepto sales data using advanced SQL — CTEs, window functions & JOINs �
 
 <td width="50%" valign="top">
 
-### `06` &nbsp; [Superstore Data Analysis](https://github.com/Supritam-Pal/Superstore--Data_Analysis)
+### `07` &nbsp; [Superstore Data Analysis](https://github.com/Supritam-Pal/Superstore--Data_Analysis)
 
 Sales, profit & regional performance across product categories. Uncovered growth opportunities and underperforming segments using interactive dashboards.
 
@@ -178,7 +203,7 @@ Sales, profit & regional performance across product categories. Uncovered growth
 
 <td width="50%" valign="top">
 
-### `07` &nbsp; [Healthcare Data Analysis](https://github.com/Supritam-Pal/Healthcare-Data_Analysis)
+### `08` &nbsp; [Healthcare Data Analysis](https://github.com/Supritam-Pal/Healthcare-Data_Analysis)
 
 Patient records, admission trends & treatment outcomes to derive actionable healthcare insights and operational improvement recommendations.
 
@@ -192,7 +217,7 @@ Patient records, admission trends & treatment outcomes to derive actionable heal
 
 <td width="50%" valign="top">
 
-### `08` &nbsp; [Vrinda Store Sales Analysis](https://github.com/Supritam-Pal/VrindaStore-ExcelData)
+### `09` &nbsp; [Vrinda Store Sales Analysis](https://github.com/Supritam-Pal/VrindaStore-ExcelData)
 
 End-to-end sales analysis with pivot tables, slicers & charts. Tracked monthly performance trends and broke down customer demographics.
 
@@ -203,7 +228,7 @@ End-to-end sales analysis with pivot tables, slicers & charts. Tracked monthly p
 
 <td width="50%" valign="top">
 
-### `09` &nbsp; [Chocolate Sales Analysis](https://github.com/Supritam-Pal/Chocklates_sales-Dashboard)
+### `10` &nbsp; [Chocolate Sales Analysis](https://github.com/Supritam-Pal/Chocklates_sales-Dashboard)
 
 Top-selling SKUs, seasonal demand patterns & revenue drivers from chocolate product sales data to support product strategy decisions.
 
